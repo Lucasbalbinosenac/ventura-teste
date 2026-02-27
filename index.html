@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<head>
+    <link rel="stylesheet" href="https://use.typekit.net/lbq1iml.css">
+    <link rel="stylesheet" href="agendamento.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventura - Agendamento</title>
+    <style>
+        body {
+            font-family: "nunito", sans-serif;
+            margin: 0;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+
+        /* header {
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--light-grey);
+        } */
+    </style>
+</head>
+
+<body>
+
+
+    <header class="topbar">
+        <div class="topbar-inner">
+           <a href="../index.html">
+          <img src="./img/logo ventura.png" alt="ventura" class="logo-topo">
+        </a>
+
+            <div class="search-topo">
+                <img src="./img/lupa 1.png" alt="Buscar" class="lupa-icon">
+                <input type="text" placeholder="" aria-label="Buscar">
+            </div>
+
+            <div class="botao-duplo">
+                <button class="btn-ajuda">Ajuda</button>
+                <button class="btn-laranja">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+
+
+        <section>
+
+            <div class="topo-titulo">
+                <div class="info-titulo">
+                    <h1>SERRA DO MANECÃO</h1>
+                    <p class="location">★ 5,0 (200 avaliações) | 🟢 Facil acesso </p>
+                </div>
+
+                <div class="area-botoes-topo">
+                    <div class="linha-superior">
+                        <button class="btn-salvar">
+                            Salvar</button>
+                        <button class="btn-avaliar" id="btnIrAvaliacoes">Avaliação</button>
+                    </div>
+                    <button class="btn-verificar" id="btnIrReserva">Verificar Disponibilidade</button>
+                </div>
+            </div>
+
+            <div class="gallery">
+                <div class="img-placeholder main-img"><img src="./img/Image (1).jpeg" alt="" class="foto1"></div>
+                <div class="img-placeholder"><img src="./img/Image (2).jpeg" alt="" class="foto2"></div>
+                <div class="img-placeholder"><img src="./img/Image (3).jpeg" alt="" class="foto3"></div>
+                <div class="img-placeholder"><img src="./img/foto4.png" alt="" class="foto4"></div>
+                <div class="img-placeholder"><img src="./img/imagem 4.png" alt="" class="foto5"></div>
+            </div>
+        </section>
+
+        <nav class="abas-secao">
+            <a href="#descricao" class="aba">Descrição</a>
+            <a href="#mapa" class="aba">Mapa do Percurso</a>
+            <a href="#clima" class="aba">Clima</a>
+            <a href="#avaliacoes" class="aba">Avaliações</a>
+        </nav>
+        <div class="linha-divisoria"></div>
+
+
+        <div class="main-content">
+            <article id="descricao">
+                <h2 class="section-title">Sobre</h2>
+                <p>Reúna amigos ou familiares para viver uma experiência em meio à natureza e aproveitar a
+                    sensação de liberdade ao ar livre, com uma vista ampla do horizonte no alto da Serra do
+                    Manecão, em Miracatu. O local oferece a experiência única de despertar com o sol surgindo
+                    sobre um mar de nuvens entre as montanhas.</p>
+
+
+                <div class="oferece">
+                    <h2>O que esse lugar oferece</h2>
+                    <ul>
+                        <li>Cozinha rústica</li>
+                        <li>Banheiro com água quente</li>
+                        <li>Estacionamento</li>
+                        <li>Energia elétrica</li>
+                    </ul>
+                </div>
+
+                <div class="clima-box" id="clima">
+                    <h2>Clima</h2>
+
+                    <div class="grafico">
+                        <div class="fotoclima">
+                            <img src="./img/Clima IMG.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="clima-menu">
+                        <div class="clima-item active">
+                        </div>
+
+                    </div>
+            </article>
+
+
+            <aside>
+                <div class="box-reserva" id="reserva">
+                    <div class="preco">
+                        <strong>R$ 40</strong> a noite/pessoa
+                    </div>
+
+
+                    <!-- <div class="datas">
+                        <div class="campo">
+                            <span><strong>Check-in</strong></span>
+                            <p>Sab, 08 de Jun</p>
+                        </div>
+                        <div class="campo">
+                            <span><strong>Checkout</strong></span>
+                            <p>Sab, 08 de Jun</p>
+                        </div>
+                    </div> -->
+
+                    <div class="datas-box">
+
+                        <div class="data-item">
+                            <label>Check-in</label>
+                            <input type="date">
+                        </div>
+
+                        <div class="data-item">
+                            <label>Checkout</label>
+                            <input type="date">
+                        </div>
+
+                    </div>
+
+                    <div class="hospedes-box">
+
+                        <label>Hóspedes</label>
+
+                        <select class="select-hospedes">
+                            <option>1 hóspede</option>
+                            <option>2 hóspedes</option>
+                            <option>3 hóspedes</option>
+                            <option selected>4 hóspedes</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="total">
+                        <span>Total</span>
+                        <span>R$160</span>
+                    </div>
+
+
+                    <div class="cancelamento-box">
+                        Cancelamento Gratuito antes do dia 07 de jun
+                    </div>
+
+
+                    <a href="https://lucasbalbinosenac.github.io/cadastro-ventura/"><button class="btn-reservar">Reservar</button></a>
+
+
+                    <div class="aviso">
+                        Você ainda não será cobrado
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+
+        <div class="container-principal" id="avaliacoes">
+
+            <div class="sidebar-avaliacoes">
+                <h1 class="titulo-secao">Avaliações</h1>
+
+                <div class="resumo-nota">
+                    <span class="nota-grande">4,5</span>
+                    <span class="estrela-preta">★</span>
+                    <span class="qtd-avaliacoes">20 avaliações</span>
+                </div>
+
+                <div class="lista-barras">
+                    <div class="linha-barra"><span>5★</span>
+                        <div class="bg-barra">
+                            <div class="progresso" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="linha-barra"><span>4★</span>
+                        <div class="bg-barra">
+                            <div class="progresso" style="width: 10%;"></div>
+                        </div>
+                    </div>
+                    <div class="linha-barra"><span>3★</span>
+                        <div class="bg-barra"></div>
+                    </div>
+                    <div class="linha-barra"><span>2★</span>
+                        <div class="bg-barra"></div>
+                    </div>
+                    <div class="linha-barra"><span>1★</span>
+                        <div class="bg-barra"></div>
+                    </div>
+                </div>
+
+                <button class="botao-avaliar">Avalie o acampamento</button>
+            </div>
+
+            <div class="conteudo-avaliacoes">
+                <div class="campo-pesquisa">
+                    <div class="pesquisa-avaliacoes">
+                        <img src="./img/lupa 1.png" alt="Buscar" class="lupa-avaliacoes">
+                        <input type="text" placeholder="Pesquisar Avaliações">
+                    </div>
+                </div>
+
+                <div class="card-comentario">
+                    <img src="./img/luna.png" class="foto-perfil">
+                    <div class="texto-comentario">
+                        <h3 class="nome-usuario">Luna</h3>
+                        <div class="estrelas-data">★★★★★ • novembro de 2025</div>
+                        <p>A Serra do Manecão é um lugar incrível! Vista linda, ar puro e uma tranquilidade que não dá
+                            vontade de ir embora.</p>
+                    </div>
+                </div>
+
+                <div class="card-comentario">
+                    <img src="./img/manuela.png" class="foto-perfil">
+                    <div class="texto-comentario">
+                        <h3 class="nome-usuario">Manuela</h3>
+                        <div class="estrelas-data">★★★★★ • agosto de 2025</div>
+                        <p>Nunca imaginei que a Serra do Manecão fosse tão bonita. Ótima opção pra quem gosta de
+                            natureza e sossego.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <section id="mapa">
+            <h2 class="section-tittle">Onde você estará</h2>
+            <p class="sub-tittle">Miracatu, São Paulo,Brasil</p>
+            <div class="box">
+                <img src="./img/mapa.png" alt="mapa" class=" mapa">
+            </div>
+        </section>
+
+        <div class="texto-mapa">
+            <p>A localização deste camping foi verificada. A localização exata será fornecida após a confirmação da
+                reserva.</p>
+        </div>
+
+        <section class="container-anfitria">
+
+            <!-- CARD ESQUERDA -->
+            <div class="card-anfitria">
+
+                <div class="perfil-topo">
+                    <img src="./img/mulher-perfil.png" alt="Ana Clara" class="foto-perfil">
+
+                    <div class="nome-anfitria">
+                        <h3>Anfitriã: Ana Clara</h3>
+                        <p>Anfitriã excepcional</p>
+                    </div>
+                </div>
+
+                <div class="infos-card">
+                    <div>
+                        <strong>55</strong>
+                        <span>Avaliações</span>
+                    </div>
+
+                    <div>
+                        <strong>5,0 ★</strong>
+                        <span>Estrelas</span>
+                    </div>
+
+                    <div>
+                        <strong>1 ano</strong>
+                        <span>Hospedando</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- TEXTO DIREITA -->
+            <div class="texto-anfitria">
+                <h3>Ana Clara é Anfitriã excepcional</h3>
+                <p>
+                    Anfitriões excepcionais são experientes, com ótimas avaliações e
+                    que se empenham em oferecer estadias incríveis para os hóspedes.
+                </p>
+
+                <strong>Informações do anfitrião</strong>
+                <p>Taxa de resposta: 100%</p>
+                <p>Responde em até 1 hora</p>
+            </div>
+
+        </section>
+    </div>
+
+    <!--------------- RODAPÉ --------------->
+
+    <footer class="main-rodape">
+        <div class="rodape-content">
+            <div class="rodape-logo">
+                <img src="./img/ventura.png" alt="ventura-logo" class="logo-branco">
+            </div>
+            <div class="rodape-links">
+                <h4>Início</h4>
+                <p>Home</p>
+            </div>
+            <div class="rodape-links">
+                <h4>Sobre-nós</h4>
+                <p>Informações da empresa</p>
+            </div>
+            <div class="rodape-links">
+                <h4>Suporte</h4>
+                <p>FAQ</p>
+            </div>
+            <div class="rodape-contato">
+                <div class="social-icones">
+                    <img src="./img/email.png" alt="email-icone">
+                    <img src="./img/instagram.png" alt="instagram-icone">
+                    <img src="./img/facebook.png" alt="facebook-icone">
+                </div>
+                <button class="btn-rodape-contato">Contato</button>
+            </div>
+        </div>
+    </footer>
+
+    <div class="barra-inferior">
+        <p>© 2025 Ventura. Todos os direitos reservados</p>
+    </div>
+
+    <!-- -------------------JAVA-------------------- -->
+    <script>
+        const btnAval = document.getElementById("btnIrAvaliacoes");
+        const btnRes = document.getElementById("btnIrReserva");
+
+        btnAval?.addEventListener("click", () => {
+            document.getElementById("avaliacoes")?.scrollIntoView({ behavior: "smooth" });
+        });
+
+        btnRes?.addEventListener("click", () => {
+            document.getElementById("reserva")?.scrollIntoView({ behavior: "smooth" });
+        });
+    </script>
+
+</body>
+
+</html>
